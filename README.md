@@ -8,6 +8,23 @@ My work spans embedded firmware and ROS 2 software. I use C++ and Python to conn
 
 [LinkedIn](https://www.linkedin.com/in/mohammed-fayas-mv/) · [Email](mailto:fayasmvofficial@gmail.com)
 
+## Skills and platforms
+
+**Robotics & navigation**  
+![ROS 2](skills/ros.svg) ![Nav2](skills/compass.svg) ![SLAM](skills/map.svg) ![Gazebo](skills/box.svg) ![RViz](skills/view.svg) ![TF2](skills/axis.svg)
+
+**Programming**  
+![C++](skills/cplusplus.svg) ![Python](skills/python.svg) ![Bash](skills/gnubash.svg) ![JavaScript](skills/javascript.svg) ![MicroPython](skills/micropython.svg)
+
+**Vision & sensing**  
+![OpenCV](skills/opencv.svg) ![ArUco](skills/qr.svg) ![LiDAR](skills/radar.svg) ![RealSense](skills/camera.svg)
+
+**Hardware**  
+![ESP32](skills/espressif.svg) ![Arduino](skills/arduino.svg) ![Jetson](skills/nvidia.svg) ![PlatformIO](skills/platformio.svg) ![CAN](skills/link.svg)
+
+**Development**  
+![Linux](skills/linux.svg) ![Git](skills/git.svg) ![CMake](skills/cmake.svg) ![GitHub Actions](skills/githubactions.svg)
+
 ## Selected projects
 
 | Project | What you'll find |
