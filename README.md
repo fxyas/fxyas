@@ -1,28 +1,24 @@
-# Mohammed Fayas MV
+# Hi, I'm Mohammed Fayas MV
 
-**Robotics Software Engineer · Autonomous Mobile Robots · ROS 2 & Nav2**
+I'm a robotics software engineer working on **navigation and control for autonomous mobile robots (AMRs)**. I enjoy taking robots from simulation onto the floor and figuring out why they behave differently once real sensors and motors are involved.
 
-I work on mobile robots, from sensor drivers and motor control to mapping, obstacle avoidance and docking. My industrial AMR work includes Nav2 tuning, LiDAR and depth cameras, battery integration and diagnostics for operators.
+On industrial AMRs, I tune Nav2 for obstacle avoidance using LiDAR and depth cameras. I also work on docking, battery management system integration and diagnostics that help operators understand what the robot is doing.
+
+My work spans embedded firmware and ROS 2 software. I use C++ and Python to connect sensors, plan motion and test robot behavior. I also explore robot vision through camera calibration and marker tracking for robotic arms.
 
 [LinkedIn](https://www.linkedin.com/in/mohammed-fayas-mv/) · [Email](mailto:fayasmvofficial@gmail.com)
 
-## [How much farther should a robot travel for a wider aisle?](https://github.com/fxyas/clearance_planner)
+## Selected projects
 
-A C++17 global planner for Nav2 on ROS 2 Jazzy. In a synthetic warehouse test, the robot gained **20 cm of minimum obstacle margin** by taking a **1.12 m longer route**. The wider route also took more work to find, with 6,116 cell expansions compared with 161.
-
-[![Distance-only and cost-aware A* paths on the same synthetic map](https://raw.githubusercontent.com/fxyas/clearance_planner/main/bench/routes.png)](https://github.com/fxyas/clearance_planner)
-
-[Reproduce the benchmark](https://github.com/fxyas/clearance_planner#reproduce-without-ros) · [Review the C++ search](https://github.com/fxyas/clearance_planner/blob/main/src/search.hpp) · [See the ROS integration and 200-grid Dijkstra tests](https://github.com/fxyas/clearance_planner/blob/main/tests/search.cpp)
-
-## More robotics projects
-
-| Project | What to look for |
+| Project | What you'll find |
 |---|---|
-| [Mobile robot navigation](https://github.com/fxyas/navigation_robot) | Custom differential-drive model in Gazebo, LiDAR mapping with SLAM Toolbox and Cartographer, and a TurtleBot3 Nav2 example on a saved map. |
-| [Self-balancing robot](https://github.com/fxyas/Self-Balancing-Robot) | Hardware videos of PID tuning and recovery after a disturbance. ROS 2 velocity commands connect the joystick to the robot. |
-| [Hand-eye calibration](https://github.com/fxyas/hand_eye_callibration) | Five OpenCV solvers, calibration error reporting and ArUco marker targets for a robot arm. |
-| [UBot arm vision](https://github.com/fxyas/UBot_arm) | ROS 2 camera publisher and marker pose estimation from a calibrated USB camera. |
+| [Mobile robot navigation](https://github.com/fxyas/navigation_robot) | A differential-drive robot in Gazebo, LiDAR mapping and a TurtleBot3 Nav2 demo. |
+| [Clearance planner](https://github.com/fxyas/clearance_planner) | A C++ Nav2 plugin that balances route length and obstacle clearance on synthetic maps. |
+| [Self-balancing robot](https://github.com/fxyas/Self-Balancing-Robot) | Hardware videos showing PID tuning and how the robot recovers from a push. |
+| [Hand-eye calibration](https://github.com/fxyas/hand_eye_callibration) | Five OpenCV calibration methods and error reports for robot-arm cameras. |
+| [UBot arm vision](https://github.com/fxyas/UBot_arm) | ROS 2 camera streaming and 3D pose estimation with ArUco markers. |
 
-**Tools** · C++, Python, Linux, TF2, RViz, Gazebo, OpenCV, ESP32, Arduino, CAN and serial communication
+## Education
 
-**Education** · PG Diploma in ROS, iHub (2025) · BCA in Robotics, AI & ML, Yenepoya University (2021–2024)
+- PG Diploma in ROS, iHub (2025)
+- BCA in Robotics, AI & ML, Yenepoya University (2021–2024)
